@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://raheel-ahmed-ideas-and-works.raheelaly981.workers.dev/sitemap.xml
