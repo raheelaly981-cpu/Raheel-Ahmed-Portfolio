@@ -110,3 +110,32 @@ body::before{background:
 @media(max-width:900px){.snapshot{grid-template-columns:1fr}.presence-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.snapshot-stats{grid-template-columns:1fr 1fr}.presence-grid{grid-template-columns:1fr}.presence-card{padding:18px}}
 @media(prefers-reduced-motion:reduce){.snapshot-stats>div,.presence-card{transition:none!important}.snapshot-stats>div:hover,.presence-card:hover{transform:none}}
+
+/* DECORRA — Full-width project thumbnail */
+.project-card:has(.decorra-project-visual) {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+    overflow: hidden;
+}
+
+.decorra-project-visual {
+    width: 100%;
+    height: 240px;
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+    padding: 0;
+    overflow: hidden;
+}
+
+.decorra-project-visual img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.decorra-project-visual + .project-body {
+    width: 100%;
+}
+
